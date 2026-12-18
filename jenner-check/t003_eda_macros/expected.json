@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T06:11:42.338206Z",
+  "_captured_run_id": "r_de2a9912f89e41d88a5c87fc94dc9aac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 21 variables.",
+    "NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 22 variables.",
+    "NOTE: The data set SAVE.TOTAL has 47 observations and 22 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

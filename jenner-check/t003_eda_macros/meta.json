@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_eda_macros",
+  "source_file": "EDA.sas",
+  "source_blob_sha": "77b6b3462238bdbbb0eebfd7bbefb5c8fa792c6a",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "EDA.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

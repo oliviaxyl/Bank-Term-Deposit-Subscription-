@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_means",
+  "source_file": "univariate_analysis.sas",
+  "source_blob_sha": "47d286c15de5fa5b6c10d7b841cb6365337c5d54",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "univariate_analysis.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

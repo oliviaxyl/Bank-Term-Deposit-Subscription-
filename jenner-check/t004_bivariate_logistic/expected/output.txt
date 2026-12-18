@@ -1,0 +1,742 @@
+                                                   The Jenner System               06:11 Friday, December 18, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    38.265
+                                  SC                 39.148                    40.781
+                                  -2 Log L           35.890                    34.265
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.6246         1      0.2024
+                                   Score                 1.4939         1      0.2216
+                                   Wald                  1.3388         1      0.2472
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -1.3315          1.3155           1.0245      0.3115
+                       age               1    0.0373          0.0323           1.3388      0.2472
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  age                1.038         0.974         1.106
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      57.1  Somers' D     0.167
+                             Percent Discordant      40.5  Gamma         0.171
+                             Percent Tied             2.4  Tau-a         0.086
+                             Pairs                    168  c             0.583
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    29.982
+                                  SC                 39.148                    32.498
+                                  -2 Log L           35.890                    25.982
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.9075         1      0.0016
+                                   Score                 7.8324         1      0.0051
+                                   Wald                  5.5414         1      0.0186
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -1.6243          0.7949           4.1761      0.0410
+                       duration          1   0.00390         0.00166           5.5414      0.0186
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  duration           1.004         1.001         1.007
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      80.4  Somers' D     0.607
+                             Percent Discordant      19.6  Gamma         0.607
+                             Percent Tied             0.0  Tau-a         0.314
+                             Pairs                    168  c             0.804
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     3
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    39.667
+                                  SC                 39.148                    42.183
+                                  -2 Log L           35.890                    35.667
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.2225         1      0.6371
+                                   Score                 0.2226         1      0.6371
+                                   Wald                  0.2198         1      0.6392
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1    0.4584          0.7595           0.3644      0.5461
+                       campaign          1   -0.1612          0.3437           0.2198      0.6392
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  campaign           0.851         0.434         1.669
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      37.5  Somers' D     0.083
+                             Percent Discordant      29.2  Gamma         0.125
+                             Percent Tied            33.3  Tau-a         0.043
+                             Pairs                    168  c             0.542
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     4
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    35.641
+                                  SC                 39.148                    38.157
+                                  -2 Log L           35.890                    31.641
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      4.2489         1      0.0393
+                                   Score                 3.9948         1      0.0456
+                                   Wald                  3.5765         1      0.0586
+
+                                       Analysis of Maximum Likelihood Estimates                   
+
+                     Parameter           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                     ------------  --------  --------  --------------  ---------------  ----------
+                     Intercept            1    0.0938          0.4280           0.0480      0.8266
+                     emp_var_rate         1   -0.4827          0.2553           3.5765      0.0586
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                emp_var_rate           0.617         0.374         1.018
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      61.3  Somers' D     0.411
+                             Percent Discordant      20.2  Gamma         0.504
+                             Percent Tied            18.5  Tau-a         0.212
+                             Pairs                    168  c             0.705
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     5
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                                Model Convergence Status             
+
+                                   Quasi-complete separation of data points detected.
+
+WARNING: The maximum likelihood estimate may not exist.                                                                                                                              
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    35.841
+                                  SC                 39.148                    38.358
+                                  -2 Log L           35.890                    31.841
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      4.0482         1      0.0442
+                                   Score                 2.9068         1      0.0882
+                                   Wald                  0.0117         1      0.9139
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   10.2888         95.9776           0.0115      0.9146
+                       pdays             1   -0.0104          0.0961           0.0117      0.9139
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  pdays              0.990         0.820         1.195
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      21.4  Somers' D     0.214
+                             Percent Discordant       0.0  Gamma         1.000
+                             Percent Tied            78.6  Tau-a         0.111
+                             Pairs                    168  c             0.607
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     6
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    37.195
+                                  SC                 39.148                    39.711
+                                  -2 Log L           35.890                    33.195
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      2.6948         1      0.1007
+                                   Score                 2.0128         1      0.1560
+                                   Wald                  1.3569         1      0.2441
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -0.1192          0.4333           0.0757      0.7833
+                       previous          1    1.1829          1.0155           1.3569      0.2441
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  previous           3.264         0.446        23.884
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      27.4  Somers' D     0.214
+                             Percent Discordant       6.0  Gamma         0.643
+                             Percent Tied            66.7  Tau-a         0.111
+                             Pairs                    168  c             0.607
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                  Table of job by GOOD
+
+                                          job       GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          admin.   |      3 |      6 |      9
+                                                   |  11.54 |  23.08 |  34.62
+                                                   |  33.33 |  66.67 |
+                                                   |  25.00 |  42.86 |
+                                          ---------+--------+--------+
+                                          blue-col |      5 |      4 |      9
+                                                   |  19.23 |  15.38 |  34.62
+                                                   |  55.56 |  44.44 |
+                                                   |  41.67 |  28.57 |
+                                          ---------+--------+--------+
+                                          housemai |      1 |      0 |      1
+                                                   |   3.85 |   0.00 |   3.85
+                                                   | 100.00 |   0.00 |
+                                                   |   8.33 |   0.00 |
+                                          ---------+--------+--------+
+                                          manageme |      1 |      0 |      1
+                                                   |   3.85 |   0.00 |   3.85
+                                                   | 100.00 |   0.00 |
+                                                   |   8.33 |   0.00 |
+                                          ---------+--------+--------+
+                                          retired  |      0 |      2 |      2
+                                                   |   0.00 |   7.69 |   7.69
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  14.29 |
+                                          ---------+--------+--------+
+                                          self-emp |      0 |      1 |      1
+                                                   |   0.00 |   3.85 |   3.85
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |   7.14 |
+                                          ---------+--------+--------+
+                                          services |      1 |      1 |      2
+                                                   |   3.85 |   3.85 |   7.69
+                                                   |  50.00 |  50.00 |
+                                                   |   8.33 |   7.14 |
+                                          ---------+--------+--------+
+                                          unemploy |      1 |      0 |      1
+                                                   |   3.85 |   0.00 |   3.85
+                                                   | 100.00 |   0.00 |
+                                                   |   8.33 |   0.00 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                Table of marital by GOOD
+
+                                          marital     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          divorced |      3 |      1 |      4
+                                                   |  11.54 |   3.85 |  15.38
+                                                   |  75.00 |  25.00 |
+                                                   |  25.00 |   7.14 |
+                                          ---------+--------+--------+
+                                          married  |      7 |      9 |     16
+                                                   |  26.92 |  34.62 |  61.54
+                                                   |  43.75 |  56.25 |
+                                                   |  58.33 |  64.29 |
+                                          ---------+--------+--------+
+                                          single   |      2 |      4 |      6
+                                                   |   7.69 |  15.38 |  23.08
+                                                   |  33.33 |  66.67 |
+                                                   |  16.67 |  28.57 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                               Table of education by GOOD
+
+                                          education     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          basic.4y |      2 |      3 |      5
+                                                   |   7.69 |  11.54 |  19.23
+                                                   |  40.00 |  60.00 |
+                                                   |  16.67 |  21.43 |
+                                          ---------+--------+--------+
+                                          basic.6y |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          basic.9y |      2 |      0 |      2
+                                                   |   7.69 |   0.00 |   7.69
+                                                   | 100.00 |   0.00 |
+                                                   |  16.67 |   0.00 |
+                                          ---------+--------+--------+
+                                          high.sch |      4 |      2 |      6
+                                                   |  15.38 |   7.69 |  23.08
+                                                   |  66.67 |  33.33 |
+                                                   |  33.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          professi |      1 |      0 |      1
+                                                   |   3.85 |   0.00 |   3.85
+                                                   | 100.00 |   0.00 |
+                                                   |   8.33 |   0.00 |
+                                          ---------+--------+--------+
+                                          universi |      2 |      5 |      7
+                                                   |   7.69 |  19.23 |  26.92
+                                                   |  28.57 |  71.43 |
+                                                   |  16.67 |  35.71 |
+                                          ---------+--------+--------+
+                                          unknown  |      0 |      2 |      2
+                                                   |   0.00 |   7.69 |   7.69
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  14.29 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                Table of default by GOOD
+
+                                          default     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          no       |     10 |     11 |     21
+                                                   |  38.46 |  42.31 |  80.77
+                                                   |  47.62 |  52.38 |
+                                                   |  83.33 |  78.57 |
+                                          ---------+--------+--------+
+                                          unknown  |      2 |      3 |      5
+                                                   |   7.69 |  11.54 |  19.23
+                                                   |  40.00 |  60.00 |
+                                                   |  16.67 |  21.43 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                Table of housing by GOOD
+
+                                          housing     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          no       |      2 |      4 |      6
+                                                   |   7.69 |  15.38 |  23.08
+                                                   |  33.33 |  66.67 |
+                                                   |  16.67 |  28.57 |
+                                          ---------+--------+--------+
+                                          unknown  |      4 |      5 |      9
+                                                   |  15.38 |  19.23 |  34.62
+                                                   |  44.44 |  55.56 |
+                                                   |  33.33 |  35.71 |
+                                          ---------+--------+--------+
+                                          yes      |      6 |      5 |     11
+                                                   |  23.08 |  19.23 |  42.31
+                                                   |  54.55 |  45.45 |
+                                                   |  50.00 |  35.71 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                 Table of loan by GOOD
+
+                                          loan      GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          no       |      7 |      7 |     14
+                                                   |  26.92 |  26.92 |  53.85
+                                                   |  50.00 |  50.00 |
+                                                   |  58.33 |  50.00 |
+                                          ---------+--------+--------+
+                                          unknown  |      4 |      5 |      9
+                                                   |  15.38 |  19.23 |  34.62
+                                                   |  44.44 |  55.56 |
+                                                   |  33.33 |  35.71 |
+                                          ---------+--------+--------+
+                                          yes      |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                Table of contact by GOOD
+
+                                          contact     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          cellular |      5 |      7 |     12
+                                                   |  19.23 |  26.92 |  46.15
+                                                   |  41.67 |  58.33 |
+                                                   |  41.67 |  50.00 |
+                                          ---------+--------+--------+
+                                          telephon |      7 |      7 |     14
+                                                   |  26.92 |  26.92 |  53.85
+                                                   |  50.00 |  50.00 |
+                                                   |  58.33 |  50.00 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                                 Table of month by GOOD
+
+                                          month     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          apr      |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          aug      |      2 |      1 |      3
+                                                   |   7.69 |   3.85 |  11.54
+                                                   |  66.67 |  33.33 |
+                                                   |  16.67 |   7.14 |
+                                          ---------+--------+--------+
+                                          jul      |      2 |      2 |      4
+                                                   |   7.69 |   7.69 |  15.38
+                                                   |  50.00 |  50.00 |
+                                                   |  16.67 |  14.29 |
+                                          ---------+--------+--------+
+                                          jun      |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          may      |      5 |      4 |      9
+                                                   |  19.23 |  15.38 |  34.62
+                                                   |  55.56 |  44.44 |
+                                                   |  41.67 |  28.57 |
+                                          ---------+--------+--------+
+                                          nov      |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          oct      |      0 |      1 |      1
+                                                   |   0.00 |   3.85 |   3.85
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |   7.14 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                              Table of day_of_week by GOOD
+
+                                          day_of_week     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          fri      |      1 |      2 |      3
+                                                   |   3.85 |   7.69 |  11.54
+                                                   |  33.33 |  66.67 |
+                                                   |   8.33 |  14.29 |
+                                          ---------+--------+--------+
+                                          mon      |      3 |      2 |      5
+                                                   |  11.54 |   7.69 |  19.23
+                                                   |  60.00 |  40.00 |
+                                                   |  25.00 |  14.29 |
+                                          ---------+--------+--------+
+                                          thu      |      3 |      3 |      6
+                                                   |  11.54 |  11.54 |  23.08
+                                                   |  50.00 |  50.00 |
+                                                   |  25.00 |  21.43 |
+                                          ---------+--------+--------+
+                                          tue      |      2 |      3 |      5
+                                                   |   7.69 |  11.54 |  19.23
+                                                   |  40.00 |  60.00 |
+                                                   |  16.67 |  21.43 |
+                                          ---------+--------+--------+
+                                          wed      |      3 |      4 |      7
+                                                   |  11.54 |  15.38 |  26.92
+                                                   |  42.86 |  57.14 |
+                                                   |  25.00 |  28.57 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+
+                                               Table of poutcome by GOOD
+
+                                          poutcome     GOOD
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                          failure  |      1 |      1 |      2
+                                                   |   3.85 |   3.85 |   7.69
+                                                   |  50.00 |  50.00 |
+                                                   |   8.33 |   7.14 |
+                                          ---------+--------+--------+
+                                          nonexist |     11 |     10 |     21
+                                                   |  42.31 |  38.46 |  80.77
+                                                   |  52.38 |  47.62 |
+                                                   |  91.67 |  71.43 |
+                                          ---------+--------+--------+
+                                          success  |      0 |      3 |      3
+                                                   |   0.00 |  11.54 |  11.54
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  21.43 |
+                                          ---------+--------+--------+
+                                          Total          12       14       26
+                                                      46.15    53.85   100.00
+
+                                                   The Jenner System               06:11 Friday, December 18, 2026     8
+
+                                                  The MEANS Procedure
+
+                   Variable         N            Mean         Std Dev         Minimum         Maximum
+                   ----------------------------------------------------------------------------------
+                   age             26      40.5769231      15.4017482      23.0000000      92.0000000
+                   duration        26     535.0000000     468.9025485      71.0000000    1628.0000000
+                   campaign        26       1.8846154       1.1773503       1.0000000       5.0000000
+                   previous        26       0.3461538       0.8918434       0.0000000       4.0000000
+                   emp_var_rate    26      -0.2538462       1.8760023      -3.4000000       1.4000000
+                   ----------------------------------------------------------------------------------
+

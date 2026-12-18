@@ -1,0 +1,75 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname save "."; /* was C:\Users\xliu702\Desktop\bankproject */
+NOTE: Libref SAVE was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_f188f42f029b40179de103ce4cf3ea3d
+5
+6          data save.bank_additional1;
+7          infile datalines DLM=';'; /* was the bank-additional-full.csv file, 47-row sample inline */
+8          input age job $ marital $ education $ default $ housing $ loan $ contact $ month $ day_of_week $ duration campaign pdays previous poutcome $ emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y $;
+9          keep age job marital education default housing loan contact month day_of_week duration campaign pdays previous poutcome emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y;
+10         datalines;
+58         ;
+59         run;
+
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         data save.bank_additional1;
+62         set save.bank_additional1;
+63         if y="no" then GOOD=0;
+64         else if y="yes" then GOOD=1;
+65         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+66
+67         data save.total; /* input2.sas reads save.total, which is not defined in the repo */
+68         set save.bank_additional1;
+69         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.TOTAL has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+70
+71         data save.DEV save.VAL;
+72         set save.total;
+73         if ranuni(14380132)<0.5 then output save.DEV;
+74         else output save.VAL;
+75         run;
+
+NOTE: There were 47 observations read from the data set SAVE.TOTAL.
+NOTE: The data set SAVE.DEV has 26 observations and 22 variables.
+NOTE: The data set SAVE.VAL has 21 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+76
+77         proc means data =save.DEV;
+78         var age duration campaign previous emp_var_rate;    /*** the visual display of statistics information **/
+79         run;
+NOTE: There were 26 observations read from the data set SAVE.DEV.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+80

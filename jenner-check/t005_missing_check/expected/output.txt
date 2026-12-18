@@ -1,0 +1,300 @@
+                                                   The Jenner System               06:11 Friday, December 18, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                job            Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                marital        Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                education      Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                default        Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                housing        Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                loan           Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                contact        Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                month          Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                day_of_week    Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                poutcome       Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                y              Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                age            Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                duration       Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                campaign       Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                pdays          Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                previous       Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                               emp_var_rate    Frequency
+                                               -------------------------
+                                               Not Missing           47
+
+                                              cons_price_idx    Frequency
+                                              ---------------------------
+                                              Not Missing             47
+
+                                               cons_conf_idx    Frequency
+                                               --------------------------
+                                               Not Missing            47
+
+                                                euribor3m      Frequency
+                                                ------------------------
+                                                Not Missing          47
+
+                                                nr_employed    Frequency
+                                                ------------------------
+                                                Not Missing          47
+                                                   The Jenner System               06:11 Friday, December 18, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                                age    Frequency     Percent     Frequency      Percent
+                                --------------------------------------------------------
+                                 23           2        4.26             2         4.26
+                                 24           1        2.13             3         6.38
+                                 25           2        4.26             5        10.64
+                                 27           2        4.26             7        14.89
+                                 30           4        8.51            11        23.40
+                                 31           3        6.38            14        29.79
+                                 32           2        4.26            16        34.04
+                                 33           2        4.26            18        38.30
+                                 34           2        4.26            20        42.55
+                                 35           1        2.13            21        44.68
+                                 36           2        4.26            23        48.94
+                                 37           2        4.26            25        53.19
+                                 38           2        4.26            27        57.45
+                                 39           2        4.26            29        61.70
+                                 42           3        6.38            32        68.09
+                                 43           2        4.26            34        72.34
+                                 44           2        4.26            36        76.60
+                                 45           1        2.13            37        78.72
+                                 50           1        2.13            38        80.85
+                                 51           1        2.13            39        82.98
+                                 52           1        2.13            40        85.11
+                                 53           1        2.13            41        87.23
+                                 56           1        2.13            42        89.36
+                                 58           2        4.26            44        93.62
+                                 69           1        2.13            45        95.74
+                                 81           1        2.13            46        97.87
+                                 92           1        2.13            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             job         Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             admin.            13       27.66            13        27.66
+                             blue-col          13       27.66            26        55.32
+                             entrepre           1        2.13            27        57.45
+                             housemai           1        2.13            28        59.57
+                             manageme           1        2.13            29        61.70
+                             retired            3        6.38            32        68.09
+                             self-emp           2        4.26            34        72.34
+                             services           7       14.89            41        87.23
+                             technici           4        8.51            45        95.74
+                             unemploy           2        4.26            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             marital     Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             divorced           6       12.77             6        12.77
+                             married           25       53.19            31        65.96
+                             single            15       31.91            46        97.87
+                             unknown            1        2.13            47       100.00
+
+                                                                   Cumulative    Cumulative
+                             education    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             basic.4y            9       19.15             9        19.15
+                             basic.6y            5       10.64            14        29.79
+                             basic.9y            4        8.51            18        38.30
+                             high.sch           11       23.40            29        61.70
+                             professi            3        6.38            32        68.09
+                             universi           12       25.53            44        93.62
+                             unknown             3        6.38            47       100.00
+
+                                                                  Cumulative    Cumulative
+                              default    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              no               37       78.72            37        78.72
+                              unknown          10       21.28            47       100.00
+
+                                                                  Cumulative    Cumulative
+                              housing    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              no               16       34.04            16        34.04
+                              unknown          10       21.28            26        55.32
+                              yes              21       44.68            47       100.00
+
+                                                                  Cumulative    Cumulative
+                              loan       Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              no               33       70.21            33        70.21
+                              unknown          10       21.28            43        91.49
+                              yes               4        8.51            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             contact     Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             cellular          27       57.45            27        57.45
+                             telephon          20       42.55            47       100.00
+
+                                                                 Cumulative    Cumulative
+                               month    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               apr             5       10.64             5        10.64
+                               aug             5       10.64            10        21.28
+                               jul             6       12.77            16        34.04
+                               jun             6       12.77            22        46.81
+                               mar             1        2.13            23        48.94
+                               may            19       40.43            42        89.36
+                               nov             4        8.51            46        97.87
+                               oct             1        2.13            47       100.00
+
+                                                                    Cumulative    Cumulative
+                            day_of_week    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            fri                   6       12.77             6        12.77
+                            mon                   9       19.15            15        31.91
+                            thu                  15       31.91            30        63.83
+                            tue                   7       14.89            37        78.72
+                            wed                  10       21.28            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             duration    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                   71           1        2.13             1         2.13
+                                   97           2        4.26             3         6.38
+                                  100           2        4.26             5        10.64
+                                  104           1        2.13             6        12.77
+                                  111           1        2.13             7        14.89
+                                  124           1        2.13             8        17.02
+                                  125           1        2.13             9        19.15
+                                  132           1        2.13            10        21.28
+                                  139           1        2.13            11        23.40
+                                  140           1        2.13            12        25.53
+                                  142           1        2.13            13        27.66
+                                  162           1        2.13            14        29.79
+                                  174           1        2.13            15        31.91
+                                  185           1        2.13            16        34.04
+                                  201           1        2.13            17        36.17
+                                  208           1        2.13            18        38.30
+                                  214           1        2.13            19        40.43
+                                  215           1        2.13            20        42.55
+                                  217           1        2.13            21        44.68
+                                  266           1        2.13            22        46.81
+                                  301           1        2.13            23        48.94
+                                  313           1        2.13            24        51.06
+                                  358           1        2.13            25        53.19
+                                  366           1        2.13            26        55.32
+                                  368           1        2.13            27        57.45
+                                  370           1        2.13            28        59.57
+                                  385           1        2.13            29        61.70
+                                  446           1        2.13            30        63.83
+                                  447           1        2.13            31        65.96
+                                  465           1        2.13            32        68.09
+                                  496           1        2.13            33        70.21
+                                  617           1        2.13            34        72.34
+                                  621           1        2.13            35        74.47
+                                  626           1        2.13            36        76.60
+                                  646           1        2.13            37        78.72
+                                  676           1        2.13            38        80.85
+                                  844           1        2.13            39        82.98
+                                  849           1        2.13            40        85.11
+                                  854           1        2.13            41        87.23
+                                  946           1        2.13            42        89.36
+                                 1063           1        2.13            43        91.49
+                                 1120           1        2.13            44        93.62
+                                 1234           1        2.13            45        95.74
+                                 1618           1        2.13            46        97.87
+                                 1628           1        2.13            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             campaign    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                    1          23       48.94            23        48.94
+                                    2          14       29.79            37        78.72
+                                    3           5       10.64            42        89.36
+                                    4           2        4.26            44        93.62
+                                    5           3        6.38            47       100.00
+
+                                                                 Cumulative    Cumulative
+                               pdays    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                                   3           2        4.26             2         4.26
+                                   6           1        2.13             3         6.38
+                                  12           1        2.13             4         8.51
+                                  13           1        2.13             5        10.64
+                                 999          42       89.36            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             previous    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                    0          40       85.11            40        85.11
+                                    1           5       10.64            45        95.74
+                                    2           1        2.13            46        97.87
+                                    4           1        2.13            47       100.00
+
+                                                                  Cumulative    Cumulative
+                             poutcome    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             failure            2        4.26             2         4.26
+                             nonexist          40       85.11            42        89.36
+                             success            5       10.64            47       100.00
+
+                                                                    Cumulative    Cumulative
+                           emp_var_rate    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                                   -3.4           3        6.38             3         6.38
+                                   -2.9           2        4.26             5        10.64
+                                   -1.8          12       25.53            17        36.17
+                                   -1.7           3        6.38            20        42.55
+                                   -0.1           2        4.26            22        46.81
+                                    1.1          13       27.66            35        74.47
+                                    1.4          12       25.53            47       100.00
+
+                                                                Cumulative    Cumulative
+                                y      Frequency     Percent     Frequency      Percent
+                                --------------------------------------------------------
+                                no           25       53.19            25        53.19
+                                yes          22       46.81            47       100.00

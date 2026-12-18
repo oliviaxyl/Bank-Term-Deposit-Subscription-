@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_bivariate_logistic",
+  "source_file": "bivariate_analysis.sas",
+  "source_blob_sha": "044b97f829af1bb9283a8ef89dfea198136dd3aa",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "bivariate_analysis.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

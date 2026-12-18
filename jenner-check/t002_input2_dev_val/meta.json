@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_input2_dev_val",
+  "source_file": "input2.sas",
+  "source_blob_sha": "d29a7d90ed2fe936bec50f2021101cfcd2c9fc4c",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "input2.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

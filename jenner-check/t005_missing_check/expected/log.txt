@@ -1,0 +1,69 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname save "."; /* was C:\Users\xliu702\Desktop\bankproject */
+NOTE: Libref SAVE was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_23225ec20bcb48ae9bbfbdd46a3458a9
+5
+6          data save.bank_additional1;
+7          infile datalines DLM=';'; /* was the bank-additional-full.csv file, 47-row sample inline */
+8          input age job $ marital $ education $ default $ housing $ loan $ contact $ month $ day_of_week $ duration campaign pdays previous poutcome $ emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y $;
+9          keep age job marital education default housing loan contact month day_of_week duration campaign pdays previous poutcome emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y;
+10         datalines;
+58         ;
+59         run;
+
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         ******************************************************
+62         *****          Checking missing value             ****
+63         ******************************************************;
+64
+65
+66         /* create a format to group missing and nonmissing */
+67         proc format;
+68          value $missfmt ' '='Missing' other='Not Missing';
+69          value  missfmt  . ='Missing' other='Not Missing';
+70         run;
+NOTE: Format $MISSFMT has been output.
+NOTE: Format MISSFMT has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         proc freq data=save.bank_additional1;
+73         format _CHAR_ $missfmt.; /* apply format for the duration of this PROC */
+74         tables _CHAR_ / missing missprint nocum nopercent;
+75         format _NUMERIC_ missfmt.;
+76         tables _NUMERIC_ / missing missprint nocum nopercent;
+77         run;
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79
+80         **************************************************;
+81         ** run PROC FREQ to check missing value **********;
+82         proc freq data=save.bank_additional1;
+83         table age job marital education default housing loan contact month day_of_week duration campaign pdays previous poutcome emp_var_rate y;
+84         run;
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86         ** no missing value **;

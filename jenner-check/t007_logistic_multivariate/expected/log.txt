@@ -1,0 +1,178 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname save "."; /* was C:\Users\xliu702\Desktop\bankproject */
+NOTE: Libref SAVE was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_39e25ac6eb5f4520937298ef9b7a2d60
+5
+6          data save.bank_additional1;
+7          infile datalines DLM=';'; /* was the bank-additional-full.csv file, 47-row sample inline */
+8          input age job $ marital $ education $ default $ housing $ loan $ contact $ month $ day_of_week $ duration campaign pdays previous poutcome $ emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y $;
+9          keep age job marital education default housing loan contact month day_of_week duration campaign pdays previous poutcome emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y;
+10         datalines;
+58         ;
+59         run;
+
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         data save.bank_additional1;
+62         set save.bank_additional1;
+63         if y="no" then GOOD=0;
+64         else if y="yes" then GOOD=1;
+65         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+66
+67         data save.total; /* input2.sas reads save.total, which is not defined in the repo */
+68         set save.bank_additional1;
+69         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.TOTAL has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+70
+71         data save.DEV save.VAL;
+72         set save.total;
+73         if ranuni(14380132)<0.5 then output save.DEV;
+74         else output save.VAL;
+75         run;
+
+NOTE: There were 47 observations read from the data set SAVE.TOTAL.
+NOTE: The data set SAVE.DEV has 26 observations and 22 variables.
+NOTE: The data set SAVE.VAL has 21 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+76
+77         *****************************************;
+78         **      Multivariate Analysis          **;
+79         *****************************************;
+80
+81         /* adjust var default */
+82         data save.DEV;
+83         set save.DEV;
+84         if default="no" then default_adj="no";
+85         else default_adj="unknown";
+86         drop default;
+87         run;
+
+NOTE: There were 26 observations read from the data set SAVE.DEV.
+NOTE: The data set SAVE.DEV has 26 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+88
+89         data save.VAL;
+90         set save.VAL;
+91         if default="no" then default_adj="no";
+92         else default_adj="unknown";
+93         drop default;
+94         run;
+
+NOTE: There were 21 observations read from the data set SAVE.VAL.
+NOTE: The data set SAVE.VAL has 21 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+95
+96         /* variable pdays */
+97         data save.DEV;
+98         set save.DEV;
+99         if pdays=999 then pdays_adj=0;
+100        else pdays_adj=1;
+101        drop pdays;
+102        run;
+
+NOTE: There were 26 observations read from the data set SAVE.DEV.
+NOTE: The data set SAVE.DEV has 26 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+103
+104        data save.VAL;
+105        set save.VAL;
+106        if pdays=999 then pdays_adj=0;
+107        else pdays_adj=1;
+108        drop pdays;
+109        run;
+
+NOTE: There were 21 observations read from the data set SAVE.VAL.
+NOTE: The data set SAVE.VAL has 21 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+110        ***********************************************;
+111
+112
+113
+114        /* Logistic Regression */
+115
+116        ** first **;
+117
+118        ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+119        title1 'First model';
+120        proc logistic data=save.DEV descending /*plots=ROC(id=prob)*/;
+121        class job marital education housing(ref="unknown") default_adj loan(ref="unknown") contact month day_of_week(ref="mon") poutcome(ref="nonexist") / param=ref;
+122        model GOOD=age job marital education housing default_adj loan contact month day_of_week duration campaign previous poutcome emp_var_rate;
+123        /*roc 'All variables considered' age job marital education housing default_adj loan contact month day_of_week duration campaign previous poutcome emp_var_rate;*/
+124        run;
+WARNING: There is a complete separation of data points. The maximum likelihood estimate does not exist.
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+125        ods graphics off;
+NOTE: ODS Graphics is OFF.
+126        title1;
+127
+128        ** stepwise selection **;
+129        ods html file="stepwise.html";
+NOTE: ODS HTML: Destination opened (file=stepwise.html).
+130        ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+131        proc logistic data=save.DEV outmodel=save.model descending plots=ROC;
+132        class job marital education housing(ref="unknown") default_adj loan(ref="unknown") contact month day_of_week(ref="mon") poutcome(ref="nonexist") / param=ref;
+133        model GOOD=age job marital education housing default_adj loan contact month day_of_week duration campaign previous poutcome emp_var_rate / selection=stepwise rsq;
+134        roc age job marital education housing default_adj loan contact month day_of_week duration campaign previous poutcome emp_var_rate;
+135        run;
+NOTE: The data set SAVE.MODEL has 350 observations and 19 variables.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.67 seconds
+      cpu time            0.65 seconds
+      
+
+136        ods graphics off;
+NOTE: ODS Graphics is OFF.
+137        ods html close;
+NOTE: ODS HTML: Output written to /tmp/work/r_39e25ac6eb5f4520937298ef9b7a2d60/stepwise.html.
+138

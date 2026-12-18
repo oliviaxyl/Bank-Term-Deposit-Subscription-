@@ -1,0 +1,120 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname save "."; /* was C:\Users\xliu702\Desktop\bankproject */
+NOTE: Libref SAVE was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_456eea1c3c414ae7b61615ffa5214564
+5
+6          data save.bank_additional1;
+7          infile datalines DLM=';'; /* was the bank-additional-full.csv file, 47-row sample inline */
+8          input age job $ marital $ education $ default $ housing $ loan $ contact $ month $ day_of_week $ duration campaign pdays previous poutcome $ emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y $;
+9          keep age job marital education default housing loan contact month day_of_week duration campaign pdays previous poutcome emp_var_rate cons_price_idx cons_conf_idx euribor3m nr_employed y;
+10         datalines;
+58         ;
+59         run;
+
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         ***** creating GOOD variable *****;
+62         data save.bank_additional1;
+63         set save.bank_additional1;
+64         if y="no" then GOOD=0;
+65         else if y="yes" then GOOD=1;
+66         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.BANK_ADDITIONAL1 has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+67         proc freq data=save.bank_additional1;
+68         table y GOOD;
+69         run;
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+70
+71         data save.total; /* input2.sas reads save.total, which is not defined in the repo */
+72         set save.bank_additional1;
+73         run;
+
+NOTE: There were 47 observations read from the data set SAVE.BANK_ADDITIONAL1.
+NOTE: The data set SAVE.TOTAL has 47 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+74
+75         ***** creating DEV and VAL ******;
+76         data save.DEV save.VAL;
+77         set save.total;
+78         if ranuni(14380132)<0.5 then output save.DEV;
+79         else output save.VAL;
+80         run;
+
+NOTE: There were 47 observations read from the data set SAVE.TOTAL.
+NOTE: The data set SAVE.DEV has 26 observations and 22 variables.
+NOTE: The data set SAVE.VAL has 21 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+81
+82
+83         proc freq data=save.DEV;
+84         table y / missing;
+85         title 'DEV';
+86         run;
+NOTE: There were 26 observations read from the data set SAVE.DEV.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+87
+88         proc freq data=save.VAL;
+89         table y / missing;
+90         title 'DEV';
+91         run;
+NOTE: There were 21 observations read from the data set SAVE.VAL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92
+93         title;
+94
+95
+96         proc contents data=save.DEV;
+97         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+98
+99         proc freq data=save.DEV;
+100        tables education;
+101
+102        run;
+NOTE: There were 26 observations read from the data set SAVE.DEV.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

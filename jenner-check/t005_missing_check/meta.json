@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_missing_check",
+  "source_file": "missing.sas",
+  "source_blob_sha": "7ffc4b92b0d762b41422ae16872f0f8145ae9716",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "missing.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

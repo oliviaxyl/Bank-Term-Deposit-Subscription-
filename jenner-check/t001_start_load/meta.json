@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_start_load",
+  "source_file": "start.sas",
+  "source_blob_sha": "860a47c4c30155fb69a975e3f9f893c80c122f43",
+  "source_commit": "e84c313623e1cbc7d25b9e03e1d29f2b95151bb0",
+  "notes": "start.sas run on a 47-row inline sample of bank-additional-full.csv (read through infile datalines); libname path rewritten to the working directory; analysis steps unchanged."
+}

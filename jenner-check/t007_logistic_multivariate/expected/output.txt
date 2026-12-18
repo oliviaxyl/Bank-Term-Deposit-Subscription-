@@ -1,0 +1,584 @@
+                                                      First model                  06:11 Friday, December 18, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                                Class Level Information                                  
+
+                                                               Design Variables
+              Class        Value                                                                         
+              -----------  --------  --------  --------  --------  --------  --------  --------  --------
+              job          admin.           1         0         0         0         0         0         0
+                           blue-col         0         1         0         0         0         0         0
+                           housemai         0         0         1         0         0         0         0
+                           manageme         0         0         0         1         0         0         0
+                           retired          0         0         0         0         1         0         0
+                           self-emp         0         0         0         0         0         1         0
+                           services         0         0         0         0         0         0         1
+                           unemploy         0         0         0         0         0         0         0
+              marital      divorced         1         0                                                  
+                           married          0         1                                                  
+                           single           0         0                                                  
+              education    basic.4y         1         0         0         0         0         0          
+                           basic.6y         0         1         0         0         0         0          
+                           basic.9y         0         0         1         0         0         0          
+                           high.sch         0         0         0         1         0         0          
+                           professi         0         0         0         0         1         0          
+                           universi         0         0         0         0         0         1          
+                           unknown          0         0         0         0         0         0          
+              housing      no               1         0                                                  
+                           unknown          0         0                                                  
+                           yes              0         1                                                  
+              default_adj  no               1                                                            
+                           un               0                                                            
+              loan         no               1         0                                                  
+                           unknown          0         0                                                  
+                           yes              0         1                                                  
+              contact      cellular         1                                                            
+                           telephon         0                                                            
+              month        apr              1         0         0         0         0         0          
+                           aug              0         1         0         0         0         0          
+                           jul              0         0         1         0         0         0          
+                           jun              0         0         0         1         0         0          
+                           may              0         0         0         0         1         0          
+                           nov              0         0         0         0         0         1          
+                           oct              0         0         0         0         0         0          
+              day_of_week  fri              1         0         0         0                              
+                           mon              0         0         0         0                              
+                           thu              0         1         0         0                              
+                           tue              0         0         1         0                              
+                           wed              0         0         0         1                              
+              poutcome     failure          1         0                                                  
+                           nonexist         0         0                                                  
+                           success          0         1                                                  
+
+                                                Model Convergence Status          
+
+                                      Complete separation of data points detected.
+
+WARNING: The maximum likelihood estimate does not exist.                                                                                                                             
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    52.002
+                                  SC                 39.148                    84.712
+                                  -2 Log L           35.890                     0.002
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     35.8877        25      0.0733
+                                   Score                26.0000        25      0.4076
+                                   Wald                  0.0989        25      1.0000
+
+                                              Type 3 Analysis of Effects             
+
+                                  Effect              DF  Wald Chi-Square  Pr > ChiSq
+                                  ------------  --------  ---------------  ----------
+                                  age                  1           0.0002      0.9879
+                                  job                  7           0.0378      1.0000
+                                  marital              2           0.0007      0.9996
+                                  education            4           0.0207      0.9999
+                                  housing              2           0.0186      0.9907
+                                  default_adj          1           0.0032      0.9548
+                                  loan                 1           0.0001      0.9942
+                                  contact              1           0.0152      0.9019
+                                  month                5           0.0374      1.0000
+                                  day_of_week          1           0.0002      0.9881
+                                  duration             0           0.0000           .
+                                  campaign             0           0.0000           .
+                                  previous             0           0.0000           .
+                                  poutcome             0           0.0000           .
+                                  emp_var_rate         0           0.0000           .
+
+                                       Analysis of Maximum Likelihood Estimates                        
+
+                Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                ------------  --------  --------  --------  --------------  ---------------  ----------
+                Intercept                      1   47.3482          3200.7           0.0002      0.9882
+                age                            1    1.8568           122.8           0.0002      0.9879
+                job           admin.           1    -104.0          7320.1           0.0002      0.9887
+                job           blue-col         1  -57.5611         12697.2           0.0000      0.9964
+                job           housemai         1  -44.5635          5632.8           0.0001      0.9937
+                job           manageme         1    -139.3          7116.9           0.0004      0.9844
+                job           retired          1    -180.1         16005.1           0.0001      0.9910
+                job           self-emp         1   40.8498          2126.3           0.0004      0.9847
+                job           services         1    -131.8          8353.4           0.0002      0.9874
+                marital       divorced         1  -40.8498          4397.5           0.0001      0.9926
+                marital       married          1  -12.9977           890.7           0.0002      0.9884
+                education     basic.4y         1    1.8568          4998.1           0.0000      0.9997
+                education     basic.6y         1   33.4226         10282.0           0.0000      0.9974
+                education     basic.9y         1   40.8498         11584.2           0.0000      0.9972
+                education     high.sch         1   68.7020          3298.9           0.0004      0.9834
+                education     professi         0         0               .                .           .
+                education     universi         0         0               .                .           .
+                housing       no               1   63.1316          3455.7           0.0003      0.9854
+                housing       yes              1   11.1409          3100.8           0.0000      0.9971
+                default_adj   no               1  -27.8522           491.2           0.0032      0.9548
+                loan          no               1  -25.9954          3558.4           0.0001      0.9942
+                loan          yes              0         0               .                .           .
+                contact       cellular         1   68.7020           557.3           0.0152      0.9019
+                month         apr              1   -1.8568          1113.8           0.0000      0.9987
+                month         aug              1    -118.8          1823.1           0.0042      0.9480
+                month         jul              1    -165.3          4933.5           0.0011      0.9733
+                month         jun              1  -20.4249           330.1           0.0038      0.9507
+                month         may              1  -50.1339          3219.9           0.0002      0.9876
+                month         nov              0         0               .                .           .
+                day_of_week   fri              1   -7.4272           496.2           0.0002      0.9881
+                day_of_week   thu              0         0               .                .           .
+                day_of_week   tue              0         0               .                .           .
+                day_of_week   wed              0         0               .                .           .
+                duration                       0         0               .                .           .
+                campaign                       0         0               .                .           .
+                previous                       0         0               .                .           .
+                poutcome      failure          0         0               .                .           .
+                poutcome      success          0         0               .                .           .
+                emp_var_rate                   0         0               .                .           .
+
+                                                 Odds Ratio Estimates                           
+
+                                                                      95% Wald Confidence Limits
+                       Effect                         Point Estimate                            
+                       -----------------------------  --------------  ------------  ------------
+                       age                                     6.403        <0.001      >999.999
+                       job admin. vs unemploy                 <0.001        <0.001      >999.999
+                       job blue-col vs unemploy               <0.001        <0.001      >999.999
+                       job housemai vs unemploy               <0.001        <0.001      >999.999
+                       job manageme vs unemploy               <0.001        <0.001      >999.999
+                       job retired vs unemploy                <0.001        <0.001      >999.999
+                       job self-emp vs unemploy             >999.999        <0.001      >999.999
+                       job services vs unemploy               <0.001        <0.001      >999.999
+                       marital divorced vs single             <0.001        <0.001      >999.999
+                       marital married vs single              <0.001        <0.001      >999.999
+                       education basic.4y vs unknown           6.403        <0.001      >999.999
+                       education basic.6y vs unknown        >999.999        <0.001      >999.999
+                       education basic.9y vs unknown        >999.999        <0.001      >999.999
+                       education high.sch vs unknown        >999.999        <0.001      >999.999
+                       education professi vs unknown           1.000         1.000         1.000
+                       education universi vs unknown           1.000         1.000         1.000
+                       housing no vs unknown                >999.999        <0.001      >999.999
+                       housing yes vs unknown               >999.999        <0.001      >999.999
+                       default_adj no vs un                   <0.001        <0.001      >999.999
+                       loan no vs unknown                     <0.001        <0.001      >999.999
+                       loan yes vs unknown                     1.000         1.000         1.000
+                       contact cellular vs telephon         >999.999        <0.001      >999.999
+                       month apr vs oct                        0.156        <0.001      >999.999
+                       month aug vs oct                       <0.001        <0.001      >999.999
+                       month jul vs oct                       <0.001        <0.001      >999.999
+                       month jun vs oct                       <0.001        <0.001      >999.999
+                       month may vs oct                       <0.001        <0.001      >999.999
+                       month nov vs oct                        1.000         1.000         1.000
+                       day_of_week fri vs mon                 <0.001        <0.001      >999.999
+                       day_of_week thu vs mon                  1.000         1.000         1.000
+                       day_of_week tue vs mon                  1.000         1.000         1.000
+                       day_of_week wed vs mon                  1.000         1.000         1.000
+                       duration                                1.000         1.000         1.000
+                       campaign                                1.000         1.000         1.000
+                       previous                                1.000         1.000         1.000
+                       poutcome failure vs nonexist            1.000         1.000         1.000
+                       poutcome success vs nonexist            1.000         1.000         1.000
+                       emp_var_rate                            1.000         1.000         1.000
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant     100.0  Somers' D     1.000
+                             Percent Discordant       0.0  Gamma         1.000
+                             Percent Tied             0.0  Tau-a         0.517
+                             Pairs                    168  c             1.000
+
+                                                                                   06:11 Friday, December 18, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   SAVE.DEV        
+                                      Response Variable          GOOD            
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        26
+                                         Number of Observations Used        26
+
+                                                    Response Profile            
+                                            Probability modeled is GOOD='1'     
+
+                                        Ordered Value  GOOD      Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      14
+                                                    2  0                      12
+
+                                                Class Level Information                                  
+
+                                                               Design Variables
+              Class        Value                                                                         
+              -----------  --------  --------  --------  --------  --------  --------  --------  --------
+              job          admin.           1         0         0         0         0         0         0
+                           blue-col         0         1         0         0         0         0         0
+                           housemai         0         0         1         0         0         0         0
+                           manageme         0         0         0         1         0         0         0
+                           retired          0         0         0         0         1         0         0
+                           self-emp         0         0         0         0         0         1         0
+                           services         0         0         0         0         0         0         1
+                           unemploy         0         0         0         0         0         0         0
+              marital      divorced         1         0                                                  
+                           married          0         1                                                  
+                           single           0         0                                                  
+              education    basic.4y         1         0         0         0         0         0          
+                           basic.6y         0         1         0         0         0         0          
+                           basic.9y         0         0         1         0         0         0          
+                           high.sch         0         0         0         1         0         0          
+                           professi         0         0         0         0         1         0          
+                           universi         0         0         0         0         0         1          
+                           unknown          0         0         0         0         0         0          
+              housing      no               1         0                                                  
+                           unknown          0         0                                                  
+                           yes              0         1                                                  
+              default_adj  no               1                                                            
+                           un               0                                                            
+              loan         no               1         0                                                  
+                           unknown          0         0                                                  
+                           yes              0         1                                                  
+              contact      cellular         1                                                            
+                           telephon         0                                                            
+              month        apr              1         0         0         0         0         0          
+                           aug              0         1         0         0         0         0          
+                           jul              0         0         1         0         0         0          
+                           jun              0         0         0         1         0         0          
+                           may              0         0         0         0         1         0          
+                           nov              0         0         0         0         0         1          
+                           oct              0         0         0         0         0         0          
+              day_of_week  fri              1         0         0         0                              
+                           mon              0         0         0         0                              
+                           thu              0         1         0         0                              
+                           tue              0         0         1         0                              
+                           wed              0         0         0         1                              
+              poutcome     failure          1         0                                                  
+                           nonexist         0         0                                                  
+                           success          0         1                                                  
+
+                                               Step 0. Intercept entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 35.890
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               26.0000        25      0.4076
+
+                                            Step 1. Effect duration entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    29.982
+                                  SC                 39.148                    32.498
+                                  -2 Log L           35.890                    25.982
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.9075         1      0.0016
+                                   Score                 7.8324         1      0.0051
+                                   Wald                  5.5414         1      0.0186
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               25.2492        24      0.3923
+
+                                          Step 2. Effect emp_var_rate entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    24.232
+                                  SC                 39.148                    28.007
+                                  -2 Log L           35.890                    18.232
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     17.6574         2      0.0001
+                                   Score                12.0376         2      0.0024
+                                   Wald                  7.1803         2      0.0276
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               75.4868        23      <.0001
+
+                                            Step 3. Effect marital entered:
+
+                                                Model Convergence Status          
+
+                                      Complete separation of data points detected.
+
+WARNING: The maximum likelihood estimate does not exist.                                                                                                                             
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    11.524
+                                  SC                 39.148                    17.815
+                                  -2 Log L           35.890                     1.524
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     34.3655         4      <.0001
+                                   Score                16.9328         4      0.0020
+                                   Wald                  0.6963         4      0.9518
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                0.9110        17      1.0000
+
+                                           Step 4. Effect marital is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                37.890                    24.232
+                                  SC                 39.148                    28.007
+                                  -2 Log L           35.890                    18.232
+
+                                  R-Square    0.4929  Max-rescaled R-Square    0.6586
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     17.6574         2      0.0001
+                                   Score                12.0376         2      0.0024
+                                   Wald                  7.1803         2      0.0276
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               75.4868        23      <.0001
+
+      NOTE: Model building terminates because the last effect entered is removed by the Wald statistic criterion.
+
+                                             Summary of Stepwise Selection                                    
+
+                            Effect
+              Step  Entered       Removed         DF  Number In  Score Chi-Square  Wald Chi-Square  Pr > ChiSq
+          --------  ------------  --------  --------  ---------  ----------------  ---------------  ----------
+                 1  duration                       1          1            7.8324                       0.0051
+                 2  emp_var_rate                   1          2            7.3018                       0.0069
+                 3  marital                        2          3            8.1612                       0.0169
+                 4                marital          2          2                             0.3036      0.8592
+
+                                                   Variables Selected
+
+                                                   Variable    
+                                                   ------------
+                                                   duration    
+                                                   emp_var_rate
+
+                                       Analysis of Maximum Likelihood Estimates                   
+
+                     Parameter           DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                     ------------  --------  --------  --------------  ---------------  ----------
+                     Intercept            1   -2.7788          1.2873           4.6593      0.0309
+                     duration             1   0.00578         0.00238           5.8844      0.0153
+                     emp_var_rate         1   -0.8624          0.3713           5.3941      0.0202
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                duration               1.006         1.001         1.011
+                                emp_var_rate           0.422         0.204         0.874
+
+                                                Model Convergence Status                                                                                                             
+                                                                                                                                                                                     
+                                      Complete separation of data points detected.                                                                                                   
+                                                                                                                                                                                     
+WARNING: The maximum likelihood estimate does not exist.                                                                                                                             
+WARNING: The LOGISTIC procedure continues in spite of the above warning. Results shown are based on the last maximum likelihood iteration. Validity of the model fit is questionable.
+                                                                                                                                                                                     
+                                                 Model Fit Statistics                                                                                                                
+                                                                                                                                                                                     
+                                  Criterion  Intercept Only  Intercept and Covariates                                                                                                
+                                  ---------  --------------  ------------------------                                                                                                
+                                  AIC                37.890                    52.002                                                                                                
+                                  SC                 39.148                    84.712                                                                                                
+                                  -2 Log L           35.890                     0.002                                                                                                
+                                                                                                                                                                                     
+                                         Testing Global Null Hypothesis: BETA=0                                                                                                      
+                                                                                                                                                                                     
+                                   Test              Chi-Square        DF  Pr > ChiSq                                                                                                
+                                   ----------------  ----------  --------  ----------                                                                                                
+                                   Likelihood Ratio     35.8877        25      0.0733                                                                                                
+                                   Score                26.0000        25      0.4076                                                                                                
+                                   Wald                  0.0989        25      1.0000                                                                                                
+                                                                                                                                                                                     
+                                              Type 3 Analysis of Effects                                                                                                             
+                                                                                                                                                                                     
+                                  Effect              DF  Wald Chi-Square  Pr > ChiSq                                                                                                
+                                  ------------  --------  ---------------  ----------                                                                                                
+                                  age                  1           0.0002      0.9879                                                                                                
+                                  job                  7           0.0378      1.0000                                                                                                
+                                  marital              2           0.0007      0.9996                                                                                                
+                                  education            4           0.0207      0.9999                                                                                                
+                                  housing              2           0.0186      0.9907                                                                                                
+                                  default_adj          1           0.0032      0.9548                                                                                                
+                                  loan                 1           0.0001      0.9942                                                                                                
+                                  contact              1           0.0152      0.9019                                                                                                
+                                  month                5           0.0374      1.0000                                                                                                
+                                  day_of_week          1           0.0002      0.9881                                                                                                
+                                  duration             0           0.0000           .                                                                                                
+                                  campaign             0           0.0000           .                                                                                                
+                                  previous             0           0.0000           .                                                                                                
+                                  poutcome             0           0.0000           .                                                                                                
+                                  emp_var_rate         0           0.0000           .                                                                                                
+                                                                                                                                                                                     
+                                       Analysis of Maximum Likelihood Estimates                                                                                                      
+                                                                                                                                                                                     
+                Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq                                                                              
+                ------------  --------  --------  --------  --------------  ---------------  ----------                                                                              
+                Intercept                      1   47.3482          3200.7           0.0002      0.9882                                                                              
+                age                            1    1.8568           122.8           0.0002      0.9879                                                                              
+                job           admin.           1    -104.0          7320.1           0.0002      0.9887                                                                              
+                job           blue-col         1  -57.5611         12697.2           0.0000      0.9964                                                                              
+                job           housemai         1  -44.5635          5632.8           0.0001      0.9937                                                                              
+                job           manageme         1    -139.3          7116.9           0.0004      0.9844                                                                              
+                job           retired          1    -180.1         16005.1           0.0001      0.9910                                                                              
+                job           self-emp         1   40.8498          2126.3           0.0004      0.9847                                                                              
+                job           services         1    -131.8          8353.4           0.0002      0.9874                                                                              
+                marital       divorced         1  -40.8498          4397.5           0.0001      0.9926                                                                              
+                marital       married          1  -12.9977           890.7           0.0002      0.9884                                                                              
+                education     basic.4y         1    1.8568          4998.1           0.0000      0.9997                                                                              
+                education     basic.6y         1   33.4226         10282.0           0.0000      0.9974                                                                              
+                education     basic.9y         1   40.8498         11584.2           0.0000      0.9972                                                                              
+                education     high.sch         1   68.7020          3298.9           0.0004      0.9834                                                                              
+                education     professi         0         0               .                .           .                                                                              
+                education     universi         0         0               .                .           .                                                                              
+                housing       no               1   63.1316          3455.7           0.0003      0.9854                                                                              
+                housing       yes              1   11.1409          3100.8           0.0000      0.9971                                                                              
+                default_adj   no               1  -27.8522           491.2           0.0032      0.9548                                                                              
+                loan          no               1  -25.9954          3558.4           0.0001      0.9942                                                                              
+                loan          yes              0         0               .                .           .                                                                              
+                contact       cellular         1   68.7020           557.3           0.0152      0.9019                                                                              
+                month         apr              1   -1.8568          1113.8           0.0000      0.9987                                                                              
+                month         aug              1    -118.8          1823.1           0.0042      0.9480                                                                              
+                month         jul              1    -165.3          4933.5           0.0011      0.9733                                                                              
+                month         jun              1  -20.4249           330.1           0.0038      0.9507                                                                              
+                month         may              1  -50.1339          3219.9           0.0002      0.9876                                                                              
+                month         nov              0         0               .                .           .                                                                              
+                day_of_week   fri              1   -7.4272           496.2           0.0002      0.9881                                                                              
+                day_of_week   thu              0         0               .                .           .                                                                              
+                day_of_week   tue              0         0               .                .           .                                                                              
+                day_of_week   wed              0         0               .                .           .                                                                              
+                duration                       0         0               .                .           .                                                                              
+                campaign                       0         0               .                .           .                                                                              
+                previous                       0         0               .                .           .                                                                              
+                poutcome      failure          0         0               .                .           .                                                                              
+                poutcome      success          0         0               .                .           .                                                                              
+                emp_var_rate                   0         0               .                .           .                                                                              
+                                                                                                                                                                                     
+                                                 Odds Ratio Estimates                                                                                                                
+                                                                                                                                                                                     
+                                                                      95% Wald Confidence Limits                                                                                     
+                       Effect                         Point Estimate                                                                                                                 
+                       -----------------------------  --------------  ------------  ------------                                                                                     
+                       age                                     6.403        <0.001      >999.999                                                                                     
+                       job admin. vs unemploy                 <0.001        <0.001      >999.999                                                                                     
+                       job blue-col vs unemploy               <0.001        <0.001      >999.999                                                                                     
+                       job housemai vs unemploy               <0.001        <0.001      >999.999                                                                                     
+                       job manageme vs unemploy               <0.001        <0.001      >999.999                                                                                     
+                       job retired vs unemploy                <0.001        <0.001      >999.999                                                                                     
+                       job self-emp vs unemploy             >999.999        <0.001      >999.999                                                                                     
+                       job services vs unemploy               <0.001        <0.001      >999.999                                                                                     
+                       marital divorced vs single             <0.001        <0.001      >999.999                                                                                     
+                       marital married vs single              <0.001        <0.001      >999.999                                                                                     
+                       education basic.4y vs unknown           6.403        <0.001      >999.999                                                                                     
+                       education basic.6y vs unknown        >999.999        <0.001      >999.999                                                                                     
+                       education basic.9y vs unknown        >999.999        <0.001      >999.999                                                                                     
+                       education high.sch vs unknown        >999.999        <0.001      >999.999                                                                                     
+                       education professi vs unknown           1.000         1.000         1.000                                                                                     
+                       education universi vs unknown           1.000         1.000         1.000                                                                                     
+                       housing no vs unknown                >999.999        <0.001      >999.999                                                                                     
+                       housing yes vs unknown               >999.999        <0.001      >999.999                                                                                     
+                       default_adj no vs un                   <0.001        <0.001      >999.999                                                                                     
+                       loan no vs unknown                     <0.001        <0.001      >999.999                                                                                     
+                       loan yes vs unknown                     1.000         1.000         1.000                                                                                     
+                       contact cellular vs telephon         >999.999        <0.001      >999.999                                                                                     
+                       month apr vs oct                        0.156        <0.001      >999.999                                                                                     
+                       month aug vs oct                       <0.001        <0.001      >999.999                                                                                     
+                       month jul vs oct                       <0.001        <0.001      >999.999                                                                                     
+                       month jun vs oct                       <0.001        <0.001      >999.999                                                                                     
+                       month may vs oct                       <0.001        <0.001      >999.999                                                                                     
+                       month nov vs oct                        1.000         1.000         1.000                                                                                     
+                       day_of_week fri vs mon                 <0.001        <0.001      >999.999                                                                                     
+                       day_of_week thu vs mon                  1.000         1.000         1.000                                                                                     
+                       day_of_week tue vs mon                  1.000         1.000         1.000                                                                                     
+                       day_of_week wed vs mon                  1.000         1.000         1.000                                                                                     
+                       duration                                1.000         1.000         1.000                                                                                     
+                       campaign                                1.000         1.000         1.000                                                                                     
+                       previous                                1.000         1.000         1.000                                                                                     
+                       poutcome failure vs nonexist            1.000         1.000         1.000                                                                                     
+                       poutcome success vs nonexist            1.000         1.000         1.000                                                                                     
+                       emp_var_rate                            1.000         1.000         1.000                                                                                     
+
+                                              ROC Association Statistics                                            
+
+   ROC Model  Mann-Whitney Area  Standard Error  95% Wald CL Lower  95% Wald CL Upper  Somers' D     Gamma     Tau-a
+   ---------  -----------------  --------------  -----------------  -----------------  ---------  --------  --------
+   Model                 0.9226          0.0719             0.7817             1.0636     0.8452    0.8452    0.4369
+   ROC1                  1.0000          0.0000             1.0000             1.0000     1.0000    1.0000    0.5169
+
